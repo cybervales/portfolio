@@ -22,9 +22,9 @@ export default function App() {
 
   return (
     <div className="app">
+      <div className="crt-overlay" />
       <Header />
       <Hero />
-      <MarqueeStrip />
       <Projects />
       <Expertise />
       <Footer />

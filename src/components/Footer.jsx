@@ -13,6 +13,7 @@ export default function Footer() {
         </a>
       </div>
       <div className="site-footer__links">
+        <a href="mailto:valen@cybervales.com" className="site-footer__link">Email ↗</a>
         <a href="#" className="site-footer__link" onClick={e => e.preventDefault()}>Upwork ↗</a>
         <a
           href="https://github.com/cybervales"

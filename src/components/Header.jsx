@@ -6,6 +6,9 @@ export default function Header() {
         <span className="site-header__wordmark">cybervales</span>
       </div>
       <div className="site-header__right">
+        <a href="mailto:valen@cybervales.com" className="site-header__link">
+          valen@cybervales.com
+        </a>
         <a
           href="https://github.com/cybervales"
           target="_blank"
