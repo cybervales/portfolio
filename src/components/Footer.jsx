@@ -13,7 +13,7 @@ export default function Footer() {
         </a>
       </div>
       <div className="site-footer__links">
-        <a href="#" className="site-footer__link">Upwork ↗</a>
+        <a href="#" className="site-footer__link" onClick={e => e.preventDefault()}>Upwork ↗</a>
         <a
           href="https://github.com/cybervales"
           target="_blank"

@@ -22,7 +22,7 @@ export default function Hero() {
             <button className="hero__cta hero__cta--primary" onClick={scrollToProjects}>
               VIEW MY WORK ↓
             </button>
-            <a href="#" className="hero__cta hero__cta--secondary">
+            <a href="#" className="hero__cta hero__cta--secondary" onClick={e => e.preventDefault()}>
               Upwork ↗
             </a>
           </div>
